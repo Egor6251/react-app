@@ -1,0 +1,21 @@
+.dialogs{
+    display: grid;
+    grid-template-columns: 10fr 30fr;
+}
+
+.dialogsItem {
+    padding: 10px;
+
+}
+
+.dialogsItem .active{
+    color: gold;
+}
+.massages{
+    padding: 10px;
+
+}
+
+.massages.massage{
+
+}
