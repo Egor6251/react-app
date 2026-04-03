@@ -15,7 +15,7 @@ const Content = () => {
             <div>
                 My posts
                 <div>
-                    <textarea></textarea>
+                    <textarea></textarea> <br></br>
                     <button>add post</button>
                 </div>
                 <div>

@@ -16,25 +16,29 @@ const Massage = (props) =>{
     return(
         <div>
             <div className={s.massage}>
-                {props.massag}
+                {props.massage}
             </div>
         </div>
     )
 }
 
-const Dialogs = () => {
+const Dialogs = (props) => {
+
+
+    debugger;
+    
+    let dialogelemnts = props.Dialog
+    .map (d => <DialogItem name={d.name} id = {d.id}/>);
+
+
+    let massageel = props.Massages.map (m => <Massage massage = {m.massage}/> );
     return (
         <div className={s.dialogs}>
             <div className={s.dialogsItem}>
-                <DialogItem name='Egor' id='1'/>
-                <DialogItem name='Petr' id='2'/>
-                <DialogItem name='Vasia' id='3'/>
-                <DialogItem name='Vanya' id='4'/>
+                {dialogelemnts}
             </div>
             <div className={s.massages}>
-                <Massage massag='hi' />
-                <Massage massag='how are you?' />
-                <Massage massag='good!' />
+                {massageel}
             </div>
 
         </div>

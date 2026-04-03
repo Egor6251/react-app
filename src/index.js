@@ -5,9 +5,20 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
+let Dialog = [
+        {id: 1, name:'Egor'},
+        {id: 2, name:'Petr'},
+        {id: 3, name:'Vasia'},
+        {id: 4, name:'Vanya'}
+    ]
+let Massages = [
+        {id:1, massage:'hi'},
+        {id:2, massage:'how are you?'},
+        {id:3, massage:'good!'}
+    ]
 root.render(
   <React.StrictMode>
-    <App />
+    <App Dialog={Dialog} Massages={Massages}/>
   </React.StrictMode>
 );
 
